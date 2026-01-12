@@ -1,0 +1,14 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/nassim/repos/summind-app/apps/core/stt/build/cmake_install.cmake",
+		"/Users/nassim/repos/summind-app/apps/core/stt/build/whisper/cmake_install.cmake",
+		"/Users/nassim/repos/summind-app/apps/core/stt/build/whisper/ggml/cmake_install.cmake",
+		"/Users/nassim/repos/summind-app/apps/core/stt/build/whisper/ggml/src/cmake_install.cmake",
+		"/Users/nassim/repos/summind-app/apps/core/stt/build/whisper/ggml/src/ggml-cpu/cmake_install.cmake",
+		"/Users/nassim/repos/summind-app/apps/core/stt/build/whisper/ggml/src/ggml-blas/cmake_install.cmake",
+		"/Users/nassim/repos/summind-app/apps/core/stt/build/whisper/ggml/src/ggml-metal/cmake_install.cmake",
+		"/Users/nassim/repos/summind-app/apps/core/stt/build/whisper/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

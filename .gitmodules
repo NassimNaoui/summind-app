@@ -1,0 +1,3 @@
+[submodule "apps/core/stt/whisper"]
+	path = apps/core/stt/whisper
+	url = https://github.com/ggerganov/whisper.cpp
